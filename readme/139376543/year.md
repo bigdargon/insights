@@ -140,21 +140,10 @@
 			<code>3036</code>
 		</td>
 	</tr>
-	<tr>
-		<td>
-			<code>2025/12/1</code>
-		</td>
-		<td>
-			<code>1580</code>
-		</td>
-		<td>
-			<code>2360</code>
-		</td>
-	</tr>
 </table>
 
 </details>
-<small><i>Last updated on 2026/11/30 6:10 PM UTC</i></small>
+<small><i>Last updated on 2026/12/1 1:56 PM UTC</i></small>
 
 ## ✂️Copy and 📋 Paste
 ### SVG Badge
